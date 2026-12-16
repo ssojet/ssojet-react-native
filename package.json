@@ -1,6 +1,6 @@
 {
   "name": "@ssojet/react-native",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "SSOJet for React Native and Expo: enterprise SSO login in a mobile app with OAuth 2.0 + PKCE, the system browser and the device keychain.",
   "keywords": [
     "react-native",
