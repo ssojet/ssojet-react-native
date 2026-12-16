@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "SSOJet Example",
+    "slug": "ssojet-react-native-example",
+    "scheme": "com.example.ssojetdemo",
+    "ios": { "bundleIdentifier": "com.example.ssojetdemo" },
+    "android": { "package": "com.example.ssojetdemo" }
+  }
+}
