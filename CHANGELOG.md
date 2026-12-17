@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.0 (2026-12-16)
+
+
+### Features
+
+* React Native and Expo sign-in with PKCE, on-device ID token checks and secure storage ([65c1f1a](https://github.com/ssojet/ssojet-react-native/commit/65c1f1a92b6c9c61a7c618138d0b0ee326968dda))
+
+## Changelog
+
 ## Unreleased
 
 ### Features
